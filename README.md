@@ -5,11 +5,11 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python" height="60" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="60" />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=kotlin" height="60" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=spring" height="60" />
+  <img width="12" />
+  <img src="https://simpleicons.dev/icons?icons=typescript&theme=dark" height="60" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=react" height="60" />
   <img width="12" />
