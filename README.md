@@ -3,21 +3,21 @@
 ###
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python" height="60" alt="python logo"  />
+  <img src="https://skillicons.dev/icons?i=python" height="60" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=java" height="60" alt="java logo"  />
+  <img src="https://skillicons.dev/icons?i=java" height="60" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ros" height="60" alt="ros logo"  />
+  <img src="https://skillicons.dev/icons?i=kotlin" height="60" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="60" alt="react logo"  />
+  <img src="https://skillicons.dev/icons?i=spring" height="60" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
+  <img src="https://skillicons.dev/icons?i=react" height="60" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript logo"  />
+  <img src="https://skillicons.dev/icons?i=vue" height="60" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="60" alt="html5 logo"  />
+  <img src="https://skillicons.dev/icons?i=ros" height="60" />
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="60" alt="css3 logo"  />
+  <img src="https://simpleicons.dev/icons?icons=rust&theme=dark" height="60" />
 </div>
 
 ###
@@ -25,7 +25,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexa-Da/Hexa-Da/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hexa-Da/Hexa-Da/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Hexa-Da/Hexa-Da/output/pacman-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/Hexa-Da/Hexa-Da/output/pacman-contribution-graph.svg">
 </picture>
 
 ###
